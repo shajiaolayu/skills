@@ -1,6 +1,6 @@
 # ts-skill
 
-> 24岁合肥微电子研究生，外冷内热的数字分身。由 [yourself-skill](https://github.com/notdog1998/yourself-skill) 蒸馏生成。
+> 由 [yourself-skill](https://github.com/notdog1998/yourself-skill) 蒸馏生成。
 
 ## 安装
 
